@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T02:59:50+00:00",
+ "generated_utc": "2026-12-04T08:07:03+00:00",
  "status": "elevated",
  "latest_quarter": "2026Q3",
  "signals": [
@@ -107,9 +107,9 @@
    "key": "canary_market",
    "name": "Debt-funded builders vs. the market",
    "reads": "Markets price funding stress at the levered edge before filings show it.",
-   "reading_text": "-39% CRWV",
+   "reading_text": "-31% CRWV",
    "state": "stress",
-   "detail": "Worst 63-day relative return. ORCL -19% vs. QQQ, -52% from relative high; CRWV -39% vs. QQQ, -63% from relative high. Prices as of 2026-11-30",
+   "detail": "Worst 63-day relative return. ORCL -25% vs. QQQ, -55% from relative high; CRWV -31% vs. QQQ, -59% from relative high. Prices as of 2026-12-03",
    "chart": {
     "labels": [
      "2025-03-28",
@@ -291,7 +291,7 @@
      90.98,
      75.6,
      78.96,
-     84.84
+     94.6
     ]
    },
    "threshold": null,
@@ -1124,13 +1124,13 @@
  },
  "alerts": [],
  "markets": {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-03",
   "canaries": {
    "ORCL": {
-    "days": 751,
-    "rel_short": -0.19129458295016266,
-    "rel_long": -0.4952151501818647,
-    "rel_drawdown": -0.52367491336268,
+    "days": 753,
+    "rel_short": -0.25158071813874194,
+    "rel_long": -0.49541154549582955,
+    "rel_drawdown": -0.5452164349221027,
     "weekly": {
      "dates": [
       "2024-12-13",
@@ -1342,15 +1342,15 @@
       57.16,
       51.56,
       51.02,
-      52.02
+      49.67
      ]
     }
    },
    "CRWV": {
-    "days": 421,
-    "rel_short": -0.38536229720404114,
-    "rel_long": -0.5673092517126026,
-    "rel_drawdown": -0.6333307177547174,
+    "days": 424,
+    "rel_short": -0.3110518485302861,
+    "rel_long": -0.44410223795133297,
+    "rel_drawdown": -0.5911167645407456,
     "weekly": {
      "dates": [
       "2025-03-28",
@@ -1532,7 +1532,7 @@
       90.98,
       75.6,
       78.96,
-      84.84
+      94.6
      ]
     }
    }
